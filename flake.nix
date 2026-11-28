@@ -11,7 +11,7 @@
       url = "github:numtide/llm-agents.nix";
     };
     raddebugger = {
-      url = "github:Hixac/raddebugger-flake";
+      url = "github:Hixac/raddebugger-flake/ai-changes";
       inputs.nixpkgs.follows = "nixpkgs";
     };
   };

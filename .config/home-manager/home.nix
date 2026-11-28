@@ -120,7 +120,10 @@
     };
   };
 
-  programs.raddebugger.enable = true;
+  programs.raddebugger = {
+    enable = true;
+    release = false;
+  };
 
   programs.home-manager.enable = true;
 }

@@ -158,15 +158,16 @@
         ]
       },
       "locked": {
-        "lastModified": 1795850396,
-        "narHash": "sha256-GxRvq7msK0dR/Vttd/jpDOyvdjGqGL/pf9N61WwNJvE=",
+        "lastModified": 1796316108,
+        "narHash": "sha256-51lFqNEWocgWPp8Kh0bIiOy70xmLap6SJT0c3qKtOc0=",
         "owner": "Hixac",
         "repo": "raddebugger-flake",
-        "rev": "7fc88bbe32e79baa3cc53b4b9564e038b61e253b",
+        "rev": "8a6975abdd13545aa17005eadd140b596dbf6a00",
         "type": "github"
       },
       "original": {
         "owner": "Hixac",
+        "ref": "ai-changes",
         "repo": "raddebugger-flake",
         "type": "github"
       }
